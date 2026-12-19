@@ -50,7 +50,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-## 📖 How to Use
+## How to Use
 
 1. Click **Add Files**, or drag PDF/Word files into the window.
 2. Click a file in the list to preview it.
