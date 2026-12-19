@@ -57,7 +57,7 @@ python main.py
 3. With a file selected, click **PDF → Word** or **Word → PDF**.
 4. The new file shows up in the list, saved in the same folder as the original.
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 PDF-tools-/
@@ -67,7 +67,7 @@ PDF-tools-/
 └── README.md
 ```
 
-## 🧰 Built With
+## Built With
 
 - [PySide6](https://doc.qt.io/qtforpython/): the GUI (Qt for Python)
 - [pdf2docx](https://github.com/dothinking/pdf2docx): PDF → Word conversion
@@ -75,14 +75,14 @@ PDF-tools-/
 - [python-docx](https://python-docx.readthedocs.io/): Word previews
 - [LibreOffice](https://www.libreoffice.org/): Word → PDF conversion
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [ ] Merge PDFs
 - [ ] Split PDFs
 - [ ] Compress PDFs
 - [ ] Rotate pages
 
-## ⚠️ Notes
+##  Notes
 
 - Converting a scanned PDF (an image of text) gives a Word file with images, not editable text.
 - Complex layouts may not look exactly the same after conversion.
